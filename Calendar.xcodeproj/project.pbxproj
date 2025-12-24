@@ -6,17 +6,36 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3BFF22082EF94E6E00FC43B5 /* CalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22002EF94E6E00FC43B5 /* CalendarApp.swift */; };
+		3BFF22092EF94E6E00FC43B5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22012EF94E6E00FC43B5 /* ContentView.swift */; };
+		3BFF220A2EF94E6E00FC43B5 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22022EF94E6E00FC43B5 /* Models.swift */; };
+		3BFF220B2EF94E6E00FC43B5 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22032EF94E6E00FC43B5 /* Services.swift */; };
+		3BFF220C2EF94E6E00FC43B5 /* EventStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22042EF94E6E00FC43B5 /* EventStore.swift */; };
+		3BFF220D2EF94E6E00FC43B5 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22052EF94E6E00FC43B5 /* CalendarViewModel.swift */; };
+		3BFF220E2EF94E6E00FC43B5 /* CalendarViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22062EF94E6E00FC43B5 /* CalendarViews.swift */; };
+		3BFF220F2EF94E6E00FC43B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3BFF22072EF94E6E00FC43B5 /* Assets.xcassets */; };
+		3BFF22112EF94E6E00FC43B5 /* LunarFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22102EF94E6E00FC43B5 /* LunarFormatter.swift */; };
+		3BFF22132EF94E6E00FC43B5 /* GregorianHolidays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22122EF94E6E00FC43B5 /* GregorianHolidays.swift */; };
+		3BFF22152EF94E6E00FC43B5 /* SolarTerms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22142EF94E6E00FC43B5 /* SolarTerms.swift */; };
+		3BFF224A2EFB103200FC43B5 /* .gitignore in Sources */ = {isa = PBXBuildFile; fileRef = 3BFF22492EFB102A00FC43B5 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3BFF21E42EF94CDA00FC43B5 /* Calendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Calendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BFF22002EF94E6E00FC43B5 /* CalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarApp.swift; sourceTree = "<group>"; };
+		3BFF22012EF94E6E00FC43B5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3BFF22022EF94E6E00FC43B5 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3BFF22032EF94E6E00FC43B5 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		3BFF22042EF94E6E00FC43B5 /* EventStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStore.swift; sourceTree = "<group>"; };
+		3BFF22052EF94E6E00FC43B5 /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		3BFF22062EF94E6E00FC43B5 /* CalendarViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViews.swift; sourceTree = "<group>"; };
+		3BFF22072EF94E6E00FC43B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3BFF22102EF94E6E00FC43B5 /* LunarFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunarFormatter.swift; sourceTree = "<group>"; };
+		3BFF22122EF94E6E00FC43B5 /* GregorianHolidays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GregorianHolidays.swift; sourceTree = "<group>"; };
+		3BFF22142EF94E6E00FC43B5 /* SolarTerms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarTerms.swift; sourceTree = "<group>"; };
+		3BFF22492EFB102A00FC43B5 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		3BFF21E62EF94CDA00FC43B5 /* Calendar */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Calendar;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3BFF21E12EF94CDA00FC43B5 /* Frameworks */ = {
@@ -45,6 +64,25 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		3BFF21E62EF94CDA00FC43B5 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				3BFF22492EFB102A00FC43B5 /* .gitignore */,
+				3BFF22002EF94E6E00FC43B5 /* CalendarApp.swift */,
+				3BFF22012EF94E6E00FC43B5 /* ContentView.swift */,
+				3BFF22022EF94E6E00FC43B5 /* Models.swift */,
+				3BFF22042EF94E6E00FC43B5 /* EventStore.swift */,
+				3BFF22032EF94E6E00FC43B5 /* Services.swift */,
+				3BFF22052EF94E6E00FC43B5 /* CalendarViewModel.swift */,
+				3BFF22062EF94E6E00FC43B5 /* CalendarViews.swift */,
+				3BFF22102EF94E6E00FC43B5 /* LunarFormatter.swift */,
+				3BFF22122EF94E6E00FC43B5 /* GregorianHolidays.swift */,
+				3BFF22142EF94E6E00FC43B5 /* SolarTerms.swift */,
+				3BFF22072EF94E6E00FC43B5 /* Assets.xcassets */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -59,9 +97,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				3BFF21E62EF94CDA00FC43B5 /* Calendar */,
 			);
 			name = Calendar;
 			packageProductDependencies = (
@@ -109,6 +144,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3BFF220F2EF94E6E00FC43B5 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +155,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3BFF22082EF94E6E00FC43B5 /* CalendarApp.swift in Sources */,
+				3BFF22092EF94E6E00FC43B5 /* ContentView.swift in Sources */,
+				3BFF220A2EF94E6E00FC43B5 /* Models.swift in Sources */,
+				3BFF220B2EF94E6E00FC43B5 /* Services.swift in Sources */,
+				3BFF224A2EFB103200FC43B5 /* .gitignore in Sources */,
+				3BFF220C2EF94E6E00FC43B5 /* EventStore.swift in Sources */,
+				3BFF220D2EF94E6E00FC43B5 /* CalendarViewModel.swift in Sources */,
+				3BFF220E2EF94E6E00FC43B5 /* CalendarViews.swift in Sources */,
+				3BFF22112EF94E6E00FC43B5 /* LunarFormatter.swift in Sources */,
+				3BFF22132EF94E6E00FC43B5 /* GregorianHolidays.swift in Sources */,
+				3BFF22152EF94E6E00FC43B5 /* SolarTerms.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
